@@ -22,7 +22,7 @@ public class OrderApplication {
 
         return Map.of(
                 "service", "order-service",
-                "status", "OPERATIONAL",
+                "status", "DEGRADED",
                 "version", version
         );
     }
